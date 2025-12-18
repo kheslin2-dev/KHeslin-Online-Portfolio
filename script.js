@@ -1,30 +1,4 @@
-var contactForm = document.getElementById("contactForm");
-if (contactForm) {
-  contactForm.addEventListener("submit", function(e) {
-    e.preventDefault();
 
-    var nameEl = document.getElementById("name");
-    var emailEl = document.getElementById("email");
-    var msgEl = document.getElementById("message");
-    var output = document.getElementById("formMsg");
-
-    var name = nameEl ? nameEl.value.trim() : "";
-    var email = emailEl ? emailEl.value.trim() : "";
-    var msg = msgEl ? msgEl.value.trim() : "";
-
-    if (!name || !email || !msg) {
-      if (output) {
-        output.textContent = "Please fill in all fields.";
-        output.style.color = "red";
-      }
-    } else {
-      if (output) {
-        output.textContent = "Message sent!";
-        output.style.color = "green";
-      }
-    }
-  });
-}
 
 // Page transition: fade in on load, fade out before navigation for links with .transition-link
 window.addEventListener('DOMContentLoaded', function() {
@@ -69,3 +43,4 @@ window.addEventListener('DOMContentLoaded', function() {
     });
   });
 });
+
